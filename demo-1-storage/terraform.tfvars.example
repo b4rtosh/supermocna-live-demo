@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars and fill in.
+project_id = "your-demo-project"
+
+# Optional: principal with read-only access to the files
+# viewer_member = "user:your-second-email@example.com"
+
+# Optional: your account, allowed to sign URLs as the service account (step 5)
+# signer_member = "user:your-email@example.com"
+
+# Retention: keep 0 at the start. Step 5 switches it on with -var retention_seconds=300
+# (objects, and terraform destroy, are then blocked for 5 min after upload).
+retention_seconds = 0

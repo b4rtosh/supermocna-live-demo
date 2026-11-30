@@ -1,0 +1,13 @@
+# Copy to terraform.tfvars and fill in.
+project_id = "your-demo-project"
+
+title = "Witajcie w chmurze!"
+
+# Your profile links (replace the URLs)
+socials = [
+  { name = "LinkedIn", url = "https://www.linkedin.com/in/your-profile" },
+  { name = "GitHub", url = "https://github.com/your-login" },
+]
+
+# Congratulations banner: switch it on with terraform apply -var congrats=true
+congrats = false

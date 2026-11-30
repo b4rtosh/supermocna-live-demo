@@ -1,0 +1,56 @@
+<!doctype html>
+<!-- Visible text is in Polish: the page is for the course participants. -->
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Witajcie w chmurze</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section id="congrats" class="congrats" hidden>
+      <div class="confetti" aria-hidden="true">🎉</div>
+      <p id="congrats-text"></p>
+    </section>
+
+    <header>
+      <p class="eyebrow">Demo na żywo · Google Cloud</p>
+      <h1 id="title">Witajcie w chmurze!</h1>
+      <p class="subtitle">Ta strona leży w <strong>Cloud Storage</strong>, Twój nick zapisuje <strong>funkcja</strong> (Cloud Run functions), a lista uczestniczek jest w bazie <strong>Firestore</strong>.</p>
+    </header>
+
+    <p id="status" class="status" role="status" hidden></p>
+
+    <form id="nick-form" class="card" hidden>
+      <label for="nick">Twój nick</label>
+      <div class="row">
+        <input id="nick" name="nick" maxlength="20" autocomplete="off" required placeholder="np. ChmurkaAnia">
+        <button type="submit">Wchodzę</button>
+      </div>
+      <p class="note">Wpisz nick, nie imię i nazwisko. Zapisujemy nick, losowy identyfikator przeglądarki i czas wizyty.</p>
+      <p id="error" class="error" role="alert"></p>
+    </form>
+
+    <section id="stats" class="card" hidden>
+      <p class="me">Jesteś tu jako <strong id="my-nick"></strong></p>
+      <div class="counters">
+        <div><span id="views" class="number">0</span><span class="label">wyświetleń</span></div>
+        <div><span id="participants" class="number">0</span><span class="label">uczestniczek</span></div>
+      </div>
+      <h2>Ostatnio na stronie</h2>
+      <ul id="nick-list" class="nick-list"></ul>
+    </section>
+
+    <section id="contact" class="card" hidden>
+      <h2>Zostańmy w kontakcie</h2>
+      <ul id="socials" class="socials"></ul>
+    </section>
+
+    <footer>
+      <p>Cloud Storage → funkcja → Firestore · całość postawiona jednym <code>terraform apply</code></p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
